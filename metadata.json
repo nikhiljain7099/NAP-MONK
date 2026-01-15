@@ -1,0 +1,7 @@
+{
+  "name": "NAP-MONK",
+  "description": "A premium, minimal personal performance and fat-loss coaching system. Build the body, master the mind with the Monk's Operating System.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
